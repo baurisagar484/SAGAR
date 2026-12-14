@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Royal Ludo</string>
+    <string name="lobby_subtitle">Pass &amp; Play or Challenge Smart Bots</string>
+    <string name="mode_pass_and_play">Pass &amp; Play</string>
+    <string name="mode_vs_computer">Vs Computer</string>
+    <string name="start_match">Start Match</string>
+    <string name="resume_match">Resume Match</string>
+    <string name="how_to_play">How to Play</string>
+    <string name="roll_dice">Roll</string>
+    <string name="back_to_lobby">Lobby</string>
+    <string name="exit_match_title">Leave current match?</string>
+    <string name="exit_match_message">Your ongoing board progress will be paused if you return to the lobby.</string>
+    <string name="stay_in_match">Keep Playing</string>
+    <string name="leave_match">Exit to Lobby</string>
+    <string name="play_again">Play Again</string>
+</resources>

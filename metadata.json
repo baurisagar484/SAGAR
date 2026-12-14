@@ -1,0 +1,6 @@
+{
+  "name": "Royal Ludo",
+  "description": "Classic 2 to 4 player Ludo board game with Pass & Play, smart AI opponents, animated pawns, and tactile dice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
